@@ -43,6 +43,8 @@ _CSS = f"""
   font-family: {FONT};
 }}
 header[data-testid="stHeader"] {{ background: transparent; }}
+/* Hide the "Fork" and GitHub buttons Streamlit Cloud adds to the header. */
+[data-testid="stToolbarActions"] {{ display: none !important; }}
 [data-testid="stMainBlockContainer"] {{ padding-top: 2.5rem; padding-bottom: 3rem; max-width: 1180px; }}
 [data-testid="stMarkdownContainer"] p {{ line-height: 1.6; }}
 
