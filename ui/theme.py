@@ -188,12 +188,13 @@ button[kind="secondary"]:hover, button[data-testid="stBaseButton-secondary"]:hov
 .kv dt {{ color: var(--muted); font-weight: 600; }}
 .kv dd {{ margin: 0; color: var(--text); font-weight: 600; }}
 
-/* ---------- Brand (sidebar) ---------- */
-.brand {{ display: flex; align-items: center; gap: 0.7rem; padding: 0.2rem 0.2rem 1.1rem; }}
-.brand .logo {{ width: 40px; height: 40px; border-radius: 12px; display: grid; place-items: center; color: #fff; flex: none;
-  background: linear-gradient(135deg, var(--accent), var(--primary) 55%, var(--deep)); box-shadow: 0 6px 16px rgba(198, 40, 40, 0.3); }}
-.brand .name {{ font-weight: 800; font-size: 1.02rem; color: var(--text); line-height: 1.15; margin: 0; }}
-.brand .tag {{ font-size: 0.74rem; color: var(--muted); margin: 0; }}
+/* ---------- Logo (sidebar header, via st.logo) ---------- */
+[data-testid="stSidebarHeader"] {{ padding-top: 1.1rem; padding-bottom: 0.6rem; align-items: center; }}
+img[data-testid="stSidebarLogo"], img[data-testid="stHeaderLogo"] {{
+  height: 52px; width: auto; max-width: none; object-fit: contain;
+  border-radius: 10px; image-rendering: auto;
+}}
+img[data-testid="stHeaderLogo"] {{ height: 44px; }}
 .side-note {{ font-size: 0.78rem; color: var(--muted); line-height: 1.5; padding: 0.9rem 1rem; border-radius: 14px;
   background: rgba(255, 255, 255, 0.6); border: 1px solid rgba(198, 40, 40, 0.10); }}
 
